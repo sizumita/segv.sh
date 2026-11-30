@@ -11,7 +11,7 @@ packages:
 # "catalog:" in that package.json; catalogMode: strict refuses a version other than the one listed here.
 catalog:
   "@cloudflare/vite-plugin": 1.66.0
-  "@cloudflare/vitest-plugin": 1.4.9
+  "@cloudflare/vitest-plugin": 1.4.11
   "@noble/ciphers": 2.4.0
   "@noble/curves": 2.4.0
   "@noble/hashes": 2.4.0
@@ -28,7 +28,7 @@ catalog:
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
   vite-plus: 1.4.0
   vitest: 5.0.5
-  wrangler: 4.154.0
+  wrangler: 4.156.0
 catalogMode: strict
 # An entry that no package names any more is deleted.
 catalogPrune: true
